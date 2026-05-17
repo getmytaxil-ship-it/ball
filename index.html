@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slam Dunk - חנות כדורסל פרימיום</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600&family=Heebo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                orange: '#FF5500', // Deep vibrant orange
+                dark: '#050505',   // Almost black
+                gray: '#1F1F1F'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'Heebo', 'sans-serif'],
+              display: ['Anton', 'Heebo', 'sans-serif'],
+              hebrew: ['Heebo', 'sans-serif'],
+            },
+            boxShadow: {
+              'glow': '0 0 20px rgba(255, 85, 0, 0.5)',
+              'inner-lg': 'inset 0 0 50px rgba(0,0,0,0.8)'
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body, html { margin: 0; padding: 0; overflow: hidden; height: 100%; background-color: #FF5500; }
+      .text-outline {
+        -webkit-text-stroke: 1px rgba(255,255,255,0.1);
+        color: transparent;
+      }
+      /* Custom scrollbar hide */
+      ::-webkit-scrollbar { display: none; }
+      
+      /* Smooth fade in */
+      .fade-in { animation: fadeIn 1s ease-out forwards; opacity: 0; }
+      @keyframes fadeIn { to { opacity: 1; } }
+    </style>
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
